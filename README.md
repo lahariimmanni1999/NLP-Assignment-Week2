@@ -1,23 +1,27 @@
-# Natural Language Processing (NLP) – Week 2 Assignment
+# Natural Language Processing (NLP) – Fundamentals
 
 ## Overview
-This repository contains hands-on exercises completed as part of my AI/ML learning journey. The assignment focuses on fundamental Natural Language Processing (NLP) techniques using Python and popular NLP libraries.
 
-The exercises demonstrate how raw text can be processed, analyzed, and transformed into meaningful information.
+This repository showcases my hands-on learning and implementation of fundamental Natural Language Processing (NLP) techniques using Python and popular NLP libraries.
+
+It explores how raw text can be processed, analysed, and transformed into meaningful information through various text preprocessing and linguistic analysis techniques.
 
 ## Objectives
-- Understand fundamental NLP concepts and text preprocessing.
-- Explore different techniques for text normalization.
+
+- Understand fundamental NLP concepts and text preprocessing techniques.
+- Explore different approaches to text normalization.
 - Identify grammatical structures using Part-of-Speech (POS) tagging.
 - Understand Named Entity Recognition (NER).
-- Analyze and interpret NLP processing results.
+- Examine and interpret the results of NLP processing techniques.
 
 ## Technologies & Libraries
+
 - Python
 - Jupyter Notebook
 - NLTK (Natural Language Toolkit)
 - spaCy
 - Pandas
+- Matplotlib
 
 ## Topics Covered
 
@@ -40,52 +44,54 @@ Identifying grammatical categories such as nouns, verbs, adjectives, and adverbs
 Exploring entity extraction using NLP libraries such as NLTK and spaCy.
 
 ### 7. NLP Summary
-Documenting observations and understanding the importance of text preprocessing in real-world NLP applications.
+Documenting observations and understanding the importance of text preprocessing in NLP applications.
 
 ## Repository Structure
 
 ```text
-NLP-Assignment-Week2/
+Natural-Language-Processing-Fundamentals/
 │
-├── NLP.ipynb
-├── Assignment2.pdf
-├── Assignment 2 Outputs text file.md
-└── README.md
+├── README.md
+├── NLP-Fundamentals.ipynb
+├── NLP-Concepts-and-Results.md
+└── NLP-Fundamentals-Exercises.pdf
 ```
 
 ## How to Run
 
-1. Clone this repository:
+### 1. Clone the repository
 
-   ```bash
-   git clone https://github.com/lahariimmanni1999/NLP-Assignment-Week2.git
-   ```
+```bash
+git clone https://github.com/lahariimmanni1999/Natural-Language-Processing-Fundamentals.git
+```
 
-2. Navigate to the project directory:
+### 2. Navigate to the project directory
 
-   ```bash
-   cd NLP-Assignment-Week2
-   ```
+```bash
+cd Natural-Language-Processing-Fundamentals
+```
 
-3. Install the required libraries:
+### 3. Install the required libraries
 
-   ```bash
-   pip install nltk spacy pandas jupyter
-   ```
+```bash
+pip install nltk spacy pandas matplotlib jupyter
+```
 
-4. Launch Jupyter Notebook:
+### 4. Launch Jupyter Notebook
 
-   ```bash
-   jupyter notebook
-   ```
+```bash
+jupyter notebook
+```
 
-5. Open `NLP.ipynb` and execute the notebook cells.
+### 5. Open the notebook
 
-**Note:** Some NLTK and spaCy language resources may need to be downloaded separately.
+Open `NLP-Fundamentals.ipynb` and execute the notebook cells.
+
+**Note:** Some NLTK datasets and spaCy language models may need to be downloaded separately before running the notebook.
 
 ## Learning Outcomes
 
-Through these exercises, I gained practical exposure to fundamental NLP techniques and understood how text preprocessing, linguistic analysis, and entity extraction contribute to applications such as chatbots, virtual assistants, document processing, and text classification.
+Through these hands-on exercises, I gained practical exposure to fundamental NLP techniques and developed an understanding of how text preprocessing, linguistic analysis, and entity extraction contribute to applications such as chatbots, virtual assistants, document processing, and text classification.
 
 ## Author
 
